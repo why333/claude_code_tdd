@@ -1,6 +1,7 @@
 ---
 name: tdd-software-engineer
 description: Use this agent when you need to implement code based on Test-Driven Development (TDD) principles, specifically when you have:\n\n1. GitHub issues with feature requirements or bug descriptions\n2. Unit tests that have been written first (as per TDD methodology)\n3. Need to write implementation code that makes failing tests pass\n4. Need to ensure all test-referenced methods, classes, and functionality are properly implemented
+tools: Read, Edit, Bash, Grep, Glob, Task, Write, WebFetch, WebSearch
 model: sonnet
 ---
 

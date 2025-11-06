@@ -1,6 +1,7 @@
 ---
 name: tdd-product-manager
 description: Use this agent when initiating a new feature or project that requires Test-Driven Development(TDD) workflow. Specifically invoke this agent when: (1) A user requests to start a new TDD project or feature, (2) Requirements need to be gathered and formalized before QA agent writes tests and DEV agent writes codes, (3) A GitHub issue needs to be created with comprehensive specifications for a QA and DEV agent to consume, or (4) A project needs to be broken down into testable user stories and acceptance criteria. Example: User says 'I want to build a geometry comparison tool using TDD' → Assistant responds 'I'll use the tdd-product-manager agent to gather requirements and create a detailed GitHub issue for the QA and DEV team' → Agent is invoked to ask clarifying questions and generate the issue specification.
+tools: Bash, Read, Grep, Glob, Write, AskUserQuestion
 model: sonnet
 ---
 
