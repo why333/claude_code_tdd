@@ -153,7 +153,6 @@ This TDD (Test-Driven Development) workflow provides an end-to-end system for bu
                                   │  ✓ Generate commit message       │
                                   │  ✓ Stage changes                 │
                                   │  ✓ Create commit                 │
-                                  │  ✓ Exclude CLAUDE.md             │
                                   │                                  │
                                   │  Output: Git commit              │
                                   └──────────────┬───────────────────┘
@@ -324,7 +323,6 @@ This TDD (Test-Driven Development) workflow provides an end-to-end system for bu
 - Generate conventional commit message
 - Stage changes
 - Create commit
-- Exclude CLAUDE.md
 - Follow commit message standards
 
 ---
